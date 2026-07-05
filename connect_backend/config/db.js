@@ -14,9 +14,9 @@ const mongoose = require("mongoose");
 const connectDB = async (uri) =>{
    try{
         await mongoose.connect(uri);
-        console.log("DB Connected Successfully");
+        console.log("Database Connected Successfully");
    }catch (err){
-        console.log("Failed to Connect DB",err);
+        console.log("Failed to Connect DB. Please Try Again",err);
    }
 }
 

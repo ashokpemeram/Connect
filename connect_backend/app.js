@@ -19,7 +19,7 @@ app.use("/api/admin",adminRoutes);
 
 app.listen(PORT,(err)=>{
     if(err){
-        console.log("Failed to start server",err);
+        console.log("Failed to start server. Please try again",err);
         process.exit(1);
     }else{
         console.log(`Server is running in PORT ${PORT}`);
